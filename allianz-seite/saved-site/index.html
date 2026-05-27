@@ -1,0 +1,197 @@
+﻿<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Allianz Empfehlung | Niklas Manßen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="site-header">
+      <div class="brand">
+        <a href="#hero" class="logo-link">
+          <img src="assets/allianz-logo.png" alt="Allianz Logo" class="brand-logo" />
+        </a>
+        <div class="agency-pill">Agentur: <strong>Niklas Manßen</strong></div>
+      </div>
+      <nav class="site-nav" aria-label="Hauptnavigation">
+        <a href="#hero">Home</a>
+        <a href="#generator">Link erstellen</a>
+        <a href="#form">Anfrage</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+    </header>
+
+    <section class="hero" id="hero">
+      <div class="hero__grid">
+        <div class="hero__intro">
+          <span class="eyebrow">Allianz Empfehlung</span>
+          <h1>Premium Empfehlung aus Ihrer Allianz Agentur</h1>
+          <p>Erstellen Sie einen persönlichen Einladungslink und teilen Sie ihn schnell per WhatsApp, E-Mail oder QR-Code.</p>
+          <div class="hero-features">
+            <article class="feature-item">
+              <img src="assets/allianz-icon.png" alt="Allianz Icon" class="feature-icon" aria-hidden="true" />
+              <div>
+                <strong>Vertrauen schaffen</strong>
+                <span>Makellose Beratung Ihrer Allianz Agentur.</span>
+              </div>
+            </article>
+            <article class="feature-item">
+              <img src="assets/allianz-icon.png" alt="Allianz Icon" class="feature-icon" aria-hidden="true" />
+              <div>
+                <strong>Schnelle Einladung</strong>
+                <span>Link generieren – teilen – beraten lassen.</span>
+              </div>
+            </article>
+            <article class="feature-item">
+              <img src="assets/allianz-icon.png" alt="Allianz Icon" class="feature-icon" aria-hidden="true" />
+              <div>
+                <strong>Diskret & sicher</strong>
+                <span>Ihre Kontaktdaten bleiben privat.</span>
+              </div>
+            </article>
+          </div>
+          <div class="hero-meta">
+            <div>
+              <p>Hauptvertretung</p>
+              <strong>Niklas Manßen</strong>
+            </div>
+            <div>
+              <p>Standort</p>
+              <strong>Leer – Ostfriesland</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <div class="hero-image-wrap">
+            <img src="assets/niklas-banner.png" alt="Niklas Manßen Allianz Agentur" class="hero-image" />
+            <div class="hero-card">
+              <img src="assets/allianz-icon.png" alt="Allianz Icon" class="hero-card__icon" />
+              <div>
+                <p>Empfehlung von</p>
+                <h2>Niklas Manßen</h2>
+                <p>Hauptvertretung Allianz</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <main class="container">
+      <section class="card card--grid" id="generator">
+        <div class="card-block">
+          <div class="section-title">
+            <h2>Persönlichen Einladungslink erstellen</h2>
+            <p>Empfehlen Sie Allianz sicher und professionell – direkt aus Ihrer Agentur.</p>
+          </div>
+          <form id="inviteForm" class="form">
+            <label>Ihr Name und Nachname<input type="text" id="inviterName" placeholder="Max Mustermann" value="Niklas Manßen" required></label>
+            <label>Ihre Telefonnummer<input type="tel" id="agentPhone" placeholder="+49 491 919010" value="+49491919010" required></label>
+            <div class="form-actions">
+              <button type="submit" class="button button--primary">Link generieren</button>
+            </div>
+          </form>
+
+          <div class="result" id="shareBlock" hidden>
+            <div class="share-header">
+              <span>Ihr Link ist bereit</span>
+              <p>Teilen Sie den Link oder kopieren Sie ihn direkt in Ihre Nachrichten.</p>
+            </div>
+            <div class="link-output" id="referralLink"></div>
+            <div class="share-actions">
+              <button class="button button--secondary" id="copyButton">Link kopieren</button>
+              <button class="button button--secondary" id="shareWhatsAppButton">WhatsApp</button>
+              <button class="button button--secondary" id="shareEmailButton">E-Mail</button>
+              <button class="button button--secondary" id="shareSmsButton">SMS</button>
+            </div>
+            <div class="qr-block" id="qrBlock" hidden>
+              <p>QR-Code scannen und direkt öffnen.</p>
+              <img alt="QR Code" id="qrCode" src="">
+            </div>
+          </div>
+        </div>
+
+        <aside class="card-block preview-panel">
+          <div class="invite-preview-card">
+            <span class="preview-label">Vorschau Ihrer Einladung</span>
+            <div class="invite-preview-card__body">
+              <img class="invite-avatar" src="assets/allianz-icon.png" alt="Allianz Icon">
+              <div>
+                <p class="invite-from">Niklas Manßen</p>
+                <p class="invite-role">Allianz Agentur</p>
+              </div>
+            </div>
+            <p class="invite-copy">Ich vertraue auf Allianz und freue mich, Ihnen eine persönliche Beratung zu bieten.</p>
+            <div class="invite-footer">
+              <span>Empfehlung mit hohem Servicelevel</span>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section class="card" id="form">
+        <div class="section-title">
+          <h2>Jetzt Anfrage senden</h2>
+          <p>Ihr Freund füllt das Formular aus und wir melden uns diskret und schnell.</p>
+        </div>
+
+        <div id="inviteBanner" class="invite-banner" hidden>
+          <p class="invite-banner__text">Sie wurden eingeladen von</p>
+          <h3 id="bannerInviter"></h3>
+          <span id="bannerRole"></span>
+        </div>
+
+        <form id="leadForm" class="form">
+          <label>Vorname und Nachname<input type="text" id="friendName" placeholder="Maria Musterfrau" required></label>
+          <label>Telefon<input type="tel" id="friendPhone" placeholder="+49 170 1234567" required></label>
+          <label>E-Mail<input type="email" id="friendEmail" placeholder="beispiel@mail.de" required></label>
+          <label>Gewünschte Versicherung<select id="serviceInterest" required>
+              <option value="">Dienstleistung wählen</option>
+              <option value="Lebensversicherung">Lebensversicherung</option>
+              <option value="Krankenversicherung">Krankenversicherung</option>
+              <option value="Kfz-Versicherung">Kfz-Versicherung</option>
+              <option value="Hausratversicherung">Hausratversicherung</option>
+            </select></label>
+          <label>Wünsche oder Fragen<textarea id="friendMessage" placeholder="Zum Beispiel: Ich möchte eine Beratung zu Kasko" rows="4"></textarea></label>
+          <button type="submit" class="button button--primary">Anfrage senden</button>
+        </form>
+
+        <div class="notification" id="submissionResult" hidden></div>
+      </section>
+
+      <section class="card contact-card" id="kontakt">
+        <div class="section-title">
+          <h2>Kontakt & Öffnungszeiten</h2>
+          <p>Allianz Versicherung Niklas Manßen Hauptvertretung</p>
+        </div>
+        <div class="contact-grid">
+          <div>
+            <p class="contact-label">Adresse</p>
+            <p>Papenburger Straße 2<br>26789 Leer Ostfriesland</p>
+          </div>
+          <div>
+            <p class="contact-label">Telefon</p>
+            <p><a href="tel:+49491919010">0491 919010</a></p>
+          </div>
+          <div>
+            <p class="contact-label">Website</p>
+            <p><a href="https://vertretung.allianz.de/niklas.manssen/" target="_blank" rel="noreferrer">vertretung.allianz.de/niklas.manssen</a></p>
+          </div>
+          <div>
+            <p class="contact-label">Öffnungszeiten</p>
+            <p>Mo–Do: 08:30–12:30 & 14:30–17:00<br>Fr: 08:30–13:00</p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
